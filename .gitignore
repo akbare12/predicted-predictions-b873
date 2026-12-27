@@ -1,0 +1,5 @@
+agent-secret.json
+maker-state.json
+__pycache__/
+*.log
+.env
